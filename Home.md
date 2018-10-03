@@ -1,4 +1,3 @@
-# Welcome to the main page
 ## Learning Github markdown
 I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the document here. https://guides.github.com/features/mastering-markdown/
 

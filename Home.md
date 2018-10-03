@@ -3,7 +3,7 @@
 I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the document here. https://guides.github.com/features/mastering-markdown/
 
 ## Adding scripts
-If you want to share a script please go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents in that folder
+If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents in that folder
 
 
 ## And now, to the wiki itself

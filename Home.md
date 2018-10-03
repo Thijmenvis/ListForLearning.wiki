@@ -9,8 +9,8 @@ If you have an idea or an issue with something in the Wiki or main repository yo
 
 ## The future?
 * When people are done with the Analysis assignment they can post their 4-in-a-row scripts here if they want to.
-* If we wanna work on a project 
-
+* If we wanna work on a project together, this could be the place for it.
+* if people wanna share personal projects they could get feedback here and help from others.
 
 ## And now, to the wiki itself
 Enjoy the links and if you’d like to talk to me about the GitHub or have good suggestions about what the GitHub could be or if you think there is a better way of formatting these resources. Please e-mail me at 0901027@hr.nl

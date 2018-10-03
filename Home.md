@@ -2,9 +2,8 @@
 ## Learning Github markdown
 I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the document here. https://guides.github.com/features/mastering-markdown/
 
-## Adding scripts
+## Sharing Code
 If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents in that folder
-
 
 ## And now, to the wiki itself
 Enjoy the links and if you’d like to talk to me about the GitHub or have good suggestions about what the GitHub could be or if you think there is a better way of formatting these resources. Please e-mail me at 0901027@hr.nl

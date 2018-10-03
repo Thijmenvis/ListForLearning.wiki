@@ -1,4 +1,3 @@
-# Python Language
 ## Python modules
 * https://pypi.org
 * https://github.com/trending?l=python

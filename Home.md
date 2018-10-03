@@ -10,8 +10,9 @@ we can really make this a homepage if you’re looking for a specific thing to l
 
 # Learning Github markdown
 I’ll leave a link for people to learn github markdown if the idea of a github instead of this clunky google doc sounds good and you’d like to add to the document there. https://guides.github.com/features/mastering-markdown/
-And now, to the document itself
-Now underneath here is the document itself. Enjoy the links and if you’d like to talk to me about the document or have good suggestions about what the github could be or if you think there is a better way of formatting these resources. Please e-mail me at 0901027@hr.nl
+
+# And now, to the wiki itself
+Enjoy the links and if you’d like to talk to me about the document or have good suggestions about what the github could be or if you think there is a better way of formatting these resources. Please e-mail me at 0901027@hr.nl
 
 I’ve added some links already and will be adding to it over-time. Please feel free to add to it. And if you want to, write a short description about the website under the title so people know what it is.
 

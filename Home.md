@@ -1,5 +1,5 @@
 ## Sharing Code
-If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents in that folder
+If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents to that folder
 
 #### Issues
 If you have an idea or an issue about something in the Wiki or main repository you can make a new issue in the Issue panel.

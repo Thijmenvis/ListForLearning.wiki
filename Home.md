@@ -15,6 +15,6 @@ Enjoy the links and if you’d like to talk to me about the GitHub or have good 
 I’ve added some links already and will be adding to it over-time. Please feel free to add to it. And if you want to, write a short description about the website under the title so people know what it is.
 
 ### Learning Github markdown
-> I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the document here. https://guides.github.com/features/mastering-markdown/
+> I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the Wiki. https://guides.github.com/features/mastering-markdown/
 
 

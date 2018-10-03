@@ -1,8 +1,8 @@
 ## Sharing Code
 If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents in that folder
 
-### Issues
-If you have an idea or an issue with something in the Wiki or main repository you can make a new issue in the Issue panel.
+#### Issues
+If you have an idea or an issue about something in the Wiki or main repository you can make a new issue in the Issue panel.
 
 ## The future?
 * When people are done with the Analysis assignment they can post their 4-in-a-row scripts here if they want to.

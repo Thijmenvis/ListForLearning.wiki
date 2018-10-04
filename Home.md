@@ -1,3 +1,7 @@
+# What this github is for
+
+you can share useful links and learning resources for the material in the classes. Also we can share extra learning resources for if we wanna learn something specific. Please make a new Page if it is a big topic and otherwise try to fit it in one of the already existing pages.
+
 ## Sharing Code
 If you want to share a script go into the SCRIPTS folder in the main <>Code window. Make a new folder with a title and add all documents to that folder
 

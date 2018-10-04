@@ -17,6 +17,8 @@ I’ve added some links already and will be adding to it over-time. Please feel 
 ### places to find stuff
 probably the best list of lists on github. It has huge library of lists with documentation/information/entertainment on many programming topics
 https://github.com/sindresorhus/awesome
+*learning resources*
+https://github.com/karlhorky/learn-to-program#readme
 
 ### Learning Github markdown
 > I’ll leave a link for people to learn github markdown if the idea of a github sounds good and you’d like to add to the Wiki. 
